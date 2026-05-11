@@ -6,7 +6,7 @@ const allProducts = [
   {
     id: 1,
     name: "Porsche 911 Poster",
-    image: "/images/CORE FRAME (5).jpg.webp",
+    image: "/images/new/ranger over (1).webp",
     price: "199",
     oldPrice: "249",
     sale: true,
@@ -14,13 +14,13 @@ const allProducts = [
   {
     id: 2,
     name: "Lamborghini Aventador",
-    image: "/images/CORE FRAME (6).jpg.webp",
+    image: "/images/new/ranger over (2).webp",
     price: "199",
   },
   {
     id: 3,
     name: "Ferrari SF90",
-    image: "/images/CORE FRAME (7).jpg.webp",
+    image: "/images/new/ranger over (3).webp",
     price: "199",
     oldPrice: "249",
     sale: true,
@@ -28,43 +28,236 @@ const allProducts = [
   {
     id: 4,
     name: "BMW M4 Competition",
-    image: "/images/CORE FRAME (17).jpg.webp",
+    image: "/images/new/ranger over (4).webp",
     price: "199",
   },
   {
     id: 5,
     name: "Nissan GTR",
-    image: "/images/CORE FRAME (9).jpg.webp",
-    price: "199",
-  },
-  {
-    id: 6,
-    name: "Supra MK4",
-    image: "/images/CORE FRAME (10).jpg.webp",
+    image: "/images/new/ranger over (9).webp",
     price: "199",
   },
   {
     id: 7,
     name: "F1 Red Bull",
-    image: "/images/CORE FRAME (11).jpg.webp",
+    image: "/images/new/ranger over (11).webp",
     price: "199",
   },
   {
     id: 8,
     name: "Defender 130",
-    image: "/images/CORE FRAME (12).jpg.webp",
+    image: "/images/new/ranger over (12).webp",
     price: "199",
   },
   {
     id: 9,
     name: "Motivation Wall Art",
-    image: "/images/CORE FRAME (13).jpg.webp",
+    image: "/images/new/ranger over (13).webp",
+    price: "199",
+  },
+
+  {
+    id: 10,
+    name: "Custom Upload Frame",
+    image: "/images/new/ranger over (15).webp",
     price: "199",
   },
   {
     id: 10,
     name: "Custom Upload Frame",
-    image: "/images/CORE FRAME (14).jpg.webp",
+    image: "/images/new/ranger over (19).webp",
+    price: "199",
+  },
+  {
+    id: 10,
+    name: "Custom Upload Frame",
+    image: "/images/new/ranger over (20).webp",
+    price: "199",
+  },
+  {
+    id: 10,
+    name: "Custom Upload Frame",
+    image: "/images/new/ranger over (21).webp",
+    price: "199",
+  },
+  {
+    id: 10,
+    name: "Custom Upload Frame",
+    image: "/images/new/ranger over (22).webp",
+    price: "199",
+  },
+  {
+    id: 10,
+    name: "Custom Upload Frame",
+    image: "/images/new/ranger over (23).webp",
+    price: "199",
+  },
+  {
+    id: 10,
+    name: "Custom Upload Frame",
+    image: "/images/new/ranger over (24).webp",
+    price: "199",
+  },
+  {
+    id: 10,
+    name: "Custom Upload Frame",
+    image: "/images/new/ranger over (25).webp",
+    price: "199",
+  },
+  {
+    id: 10,
+    name: "Custom Upload Frame",
+    image: "/images/new/ranger over (26).webp",
+    price: "199",
+  },
+  {
+    id: 10,
+    name: "Custom Upload Frame",
+    image: "/images/new/ranger over (27).webp",
+    price: "199",
+  },
+  {
+    id: 10,
+    name: "Custom Upload Frame",
+    image: "/images/new/ranger over (28).webp",
+    price: "199",
+  },
+  {
+    id: 10,
+    name: "Custom Upload Frame",
+    image: "/images/new/ranger over (29).webp",
+    price: "199",
+  },
+  {
+    id: 10,
+    name: "Custom Upload Frame",
+    image: "/images/new/ranger over (30).webp",
+    price: "199",
+  },
+  {
+    id: 10,
+    name: "Custom Upload Frame",
+    image: "/images/new/ranger over (31).webp",
+    price: "199",
+  },
+  {
+    id: 10,
+    name: "Custom Upload Frame",
+    image: "/images/new/ranger over (32).webp",
+    price: "199",
+  },
+  {
+    id: 10,
+    name: "Custom Upload Frame",
+    image: "/images/new/ranger over (33).webp",
+    price: "199",
+  },
+  {
+    id: 10,
+    name: "Custom Upload Frame",
+    image: "/images/new/ranger over (34).webp",
+    price: "199",
+  },
+  {
+    id: 10,
+    name: "Custom Upload Frame",
+    image: "/images/new/ranger over (35).webp",
+    price: "199",
+  },
+  {
+    id: 10,
+    name: "Custom Upload Frame",
+    image: "/images/new/ranger over (36).webp",
+    price: "199",
+  },
+  {
+    id: 10,
+    name: "Custom Upload Frame",
+    image: "/images/new/ranger over (37).webp",
+    price: "199",
+  },
+  {
+    id: 10,
+    name: "Custom Upload Frame",
+    image: "/images/new/ranger over (38).webp",
+    price: "199",
+  },
+  {
+    id: 10,
+    name: "Custom Upload Frame",
+    image: "/images/new/ranger over (39).webp",
+    price: "199",
+  },
+  {
+    id: 10,
+    name: "Custom Upload Frame",
+    image: "/images/new/ranger over (40).webp",
+    price: "199",
+  },
+  {
+    id: 10,
+    name: "Custom Upload Frame",
+    image: "/images/new/ranger over (41).webp",
+    price: "199",
+  },
+  {
+    id: 10,
+    name: "Custom Upload Frame",
+    image: "/images/new/ranger over (45).webp",
+    price: "199",
+  },
+  {
+    id: 10,
+    name: "Custom Upload Frame",
+    image: "/images/new/ranger over (45).webp",
+    price: "199",
+  },
+  {
+    id: 10,
+    name: "Custom Upload Frame",
+    image: "/images/new/ranger over (50).webp",
+    price: "199",
+  },
+  {
+    id: 10,
+    name: "Custom Upload Frame",
+    image: "/images/new/ranger over (51).webp",
+    price: "199",
+  },
+  {
+    id: 10,
+    name: "Custom Upload Frame",
+    image: "/images/new/ranger over (52).webp",
+    price: "199",
+  },
+  {
+    id: 10,
+    name: "Custom Upload Frame",
+    image: "/images/new/ranger over (53).webp",
+    price: "199",
+  },
+  {
+    id: 10,
+    name: "Custom Upload Frame",
+    image: "/images/new/ranger over (54).webp",
+    price: "199",
+  },
+  {
+    id: 10,
+    name: "Custom Upload Frame",
+    image: "/images/new/ranger over (55).webp",
+    price: "199",
+  },
+  {
+    id: 10,
+    name: "Custom Upload Frame",
+    image: "/images/new/ranger over (56).webp",
+    price: "199",
+  },
+  {
+    id: 10,
+    name: "Custom Upload Frame",
+    image: "/images/new/ranger over (58).webp",
     price: "199",
   },
 ];
@@ -150,9 +343,9 @@ Phone: ${formData.phone}
 
               {/* Content */}
               <div className="p-3">
-                <h3 className="text-xs md:text-sm font-medium text-gray-800 line-clamp-2">
+                {/* <h3 className="text-xs md:text-sm font-medium text-gray-800 line-clamp-2">
                   {item.name}
-                </h3>
+                </h3> */}
 
                 <div className="mt-1 flex items-center gap-2">
                   {item.oldPrice && (
