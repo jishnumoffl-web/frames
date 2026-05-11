@@ -10,7 +10,7 @@ const ContactSection = () => {
   });
 
   const handleSubmit = () => {
-    const whatsappNumber = "919744428734"; // 🔥 your number (no +)
+    const whatsappNumber = "919895018734"; // 🔥 your number (no +)
 
     const text = `
 Hello Core Frames 👋

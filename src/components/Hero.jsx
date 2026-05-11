@@ -16,13 +16,12 @@ const HeroSection = () => {
   }, []);
 
   const images = [
-    "/images/CORE FRAME (5).jpg.webp",
-    "/images/CORE FRAME (6).jpg.webp",
-    "/images/CORE FRAME (7).jpg.webp",
-    "/images/CORE FRAME (9).jpg.webp",
-    "/images/CORE FRAME (11).jpg.webp",
-    "/images/CORE FRAME (20).jpg.webp",
-    "/images/CORE FRAME (18).jpg.webp",
+    "/images/new/ranger over (1).webp",
+    "/images/new/ranger over (11).webp",
+    "/images/new/ranger over (51).webp",
+    "/images/new/ranger over (45).webp",
+    "/images/new/ranger over (23).webp",
+    "/images/new/ranger over (33).webp",
   ];
 
   return (

@@ -263,7 +263,7 @@ const allProducts = [
 ];
 
 const ProductShowcase = () => {
-  const [visibleCount, setVisibleCount] = useState(10);
+  const [visibleCount, setVisibleCount] = useState(100);
   const [selectedProduct, setSelectedProduct] = useState(null);
   const [formData, setFormData] = useState({
     name: "",
@@ -290,7 +290,7 @@ Name: ${formData.name}
 Phone: ${formData.phone}
 `;
 
-    const whatsappNumber = "919744428734"; // change if needed
+    const whatsappNumber = "919895018734"; // change if needed
     const url = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(
       message,
     )}`;
